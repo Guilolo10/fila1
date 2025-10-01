@@ -1,0 +1,7 @@
+C:\Users\lab3139\source\repos\filadeespera\filadeespera\bin\Debug\filadeespera.exe.config
+C:\Users\lab3139\source\repos\filadeespera\filadeespera\bin\Debug\filadeespera.exe
+C:\Users\lab3139\source\repos\filadeespera\filadeespera\bin\Debug\filadeespera.pdb
+C:\Users\lab3139\source\repos\filadeespera\filadeespera\obj\Debug\filadeespera.csproj.AssemblyReference.cache
+C:\Users\lab3139\source\repos\filadeespera\filadeespera\obj\Debug\filadeespera.csproj.CoreCompileInputs.cache
+C:\Users\lab3139\source\repos\filadeespera\filadeespera\obj\Debug\filadeespera.exe
+C:\Users\lab3139\source\repos\filadeespera\filadeespera\obj\Debug\filadeespera.pdb
